@@ -1,0 +1,12 @@
+streamlit
+openai
+pandas
+numpy
+python-docx
+langchain>=0.1.0
+langchain-community
+langchain-openai
+langchain-text-splitters
+faiss-cpu
+python-dotenv
+tiktoken
